@@ -280,16 +280,21 @@
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
-				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\39.png" id="TLC_39" data-flag="@X" onclick="openSidebar('TLC_39',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\40.png" id="TLC_40" data-flag="@X" onclick="openSidebar('TLC_40',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\23.png" id="TLC_23" data-flag="@X" onclick="openSidebar('TLC_23',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\20.png" id="TLC_20" data-flag="@X" onclick="openSidebar('TLC_20',false)"></div>
-				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\15.png" id="TLC_15" data-flag="@X" onclick="openSidebar('TLC_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\39.png" id="TLC_39" data-flag="@X" onclick="openSidebar('TLC_39',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\9.png" id="TLC_9" data-flag="@X" onclick="openSidebar('TLC_9',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\7.png" id="TLC_7" data-flag="@X" onclick="openSidebar('TLC_7',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\TLC-files\img\15.png" id="TLC_15" data-flag="@X" onclick="openSidebar('TLC_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="TLC_e" data-flag="@E" onclick="openSidebar('TLC_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\er.png" id="TLC_er" data-flag="@E" onclick="openSidebar('TLC_er',false)"></div>
@@ -368,6 +373,12 @@
 
 				let all_tags = new Set();
 				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
 					if (card.notes) {
 						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
 						for (const match of tagMatches) {

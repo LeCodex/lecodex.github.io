@@ -1,4 +1,18 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Lady Geist, Faustian Bargain added.
+
+
+Victor, Pain Battery
+rules_text: Undying [i](When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)[/i]
+Whenever damage is dealt to Victor, add that much {G}. You don't lose this mana as steps and phases end. [i](It lasts until it's spent.)[/i]
+Partner—Ritualists => Undying [i](When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)[/i]
+Whenever Victor is dealt damage, add that much {G}. You don't lose this mana as steps and phases end. [i](It lasts until it's spent.)[/i]
+Partner—Ritualists
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Clue added.
